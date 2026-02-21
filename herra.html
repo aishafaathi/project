@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Herra - AI Eco Shopping</title>
+  <link rel="stylesheet" href="herra.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar glass">
+  <div class="logo">
+    <img src="logo.png" alt="Herra">
+    <span>Herra</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#scanner">Scan</a>
+    <a href="#women">Women</a>
+    <a href="#">Profile</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>AI-Powered Sustainable Shopping</h1>
+  <p>Scan products. Discover alternatives. Support women.</p>
+  <button onclick="scrollToScanner()">Start Scanning</button>
+</section>
+
+<!-- AI SCANNER SECTION -->
+<section class="scanner-section" id="scanner">
+  <h2>AI Scanner</h2>
+
+  <div class="scanner-box glass">
+    <input type="file" accept="image/*">
+    <button onclick="analyze()">Analyze Product</button>
+  </div>
+
+  <div class="results glass" id="results" style="display:none;">
+    
+    <!-- Sustainability Score Circle -->
+    <div class="score-circle">
+      <div class="circle">
+        <span id="scoreValue">92</span>
+      </div>
+      <p>Sustainability Score</p>
+    </div>
+
+    <!-- Material Impact -->
+    <div class="materials">
+      <h3>Materials & Impact</h3>
+      <ul>
+        <li>♻️ 80% Biodegradable</li>
+        <li>🌿 Plastic-free handle</li>
+        <li>🔁 Recyclable packaging</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- WOMEN SECTION -->
+<section class="women" id="women">
+  <h2>Women-Led Sustainable Brands</h2>
+  <p>Empowering eco entrepreneurs globally.</p>
+</section>
+
+<!-- STICKY BOTTOM NAV -->
+<div class="bottom-nav glass">
+  <a href="#home">Home</a>
+  <a href="#scanner">Scan</a>
+  <a href="#women">Women</a>
+</div>
+
+<script>
+function analyze() {
+  document.getElementById("results").style.display = "flex";
+}
+
+function scrollToScanner() {
+  document.getElementById("scanner").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
